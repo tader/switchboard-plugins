@@ -217,6 +217,14 @@
       "icon": "https://raw.githubusercontent.com/tader/switchboard-plugin-signal/main/plugins/signal/icon.svg"
     },
     {
+      "id": "skills",
+      "name": "Skills",
+      "description": "Edit and version SKILL.md instructions. Grant each client read or edit access to selected folders and their subfolders. Requires Switchboard with connection views v1 and local operations v1.",
+      "repo": "tader/switchboard-plugin-skills",
+      "path": "plugins/skills",
+      "icon": "https://raw.githubusercontent.com/tader/switchboard-plugin-skills/main/plugins/skills/icon.svg"
+    },
+    {
       "id": "slack",
       "name": "Slack",
       "description": "Slack conversations, search, messaging and triage through shared Slack Authentication or official user OAuth.",
